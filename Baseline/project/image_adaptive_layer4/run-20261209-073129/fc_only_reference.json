@@ -1,0 +1,8 @@
+{
+  "source_comparison": "E:\\CV\\project\\Baseline\\project\\sample_adaptive_corruption\\run-20261208-233527\\comparison.csv",
+  "source_groups": {
+    "E1": "E:\\CV\\project\\Baseline\\project\\patch_corruption\\run-20261207-211854\\uniform\\stl10c_groups.csv",
+    "E2": "E:\\CV\\project\\Baseline\\project\\sample_adaptive_corruption\\run-20261208-233527\\E2\\stl10c_groups.csv",
+    "E4": "E:\\CV\\project\\Baseline\\project\\sample_adaptive_corruption\\run-20261208-233527\\E4\\stl10c_groups.csv"
+  }
+}

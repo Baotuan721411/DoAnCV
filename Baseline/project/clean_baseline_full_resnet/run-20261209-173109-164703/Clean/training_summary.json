@@ -1,0 +1,7 @@
+{
+  "experiment": "Clean",
+  "best_epoch": 28,
+  "best_validation_accuracy": 0.891,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\clean_baseline_full_resnet\\run-20261209-173109-164703\\Clean\\best.pth",
+  "epoch_seconds_total": 379.0170890004374
+}

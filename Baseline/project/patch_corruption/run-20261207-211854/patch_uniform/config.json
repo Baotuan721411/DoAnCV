@@ -1,0 +1,38 @@
+{
+  "method": "patch_uniform",
+  "patch": true,
+  "adaptive": false,
+  "training_seed": 42,
+  "epochs": 50,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "momentum": 0.0,
+  "weight_decay": 0.0001,
+  "eta_min": 0.0,
+  "scheduler_t_max": 50,
+  "flip_probability": 0.5,
+  "p_corruption": 0.5,
+  "patch_area_interval": [
+    0.5,
+    1.0
+  ],
+  "routing_warmup": null,
+  "routing_interval": null,
+  "adaptive_mix": null,
+  "ema_alpha": null,
+  "routing_temperature": null,
+  "initial_fc_sha256": "48fa6a126efb6b5cf4bd8e1579062fff1ef7d58d29b83e8dc96da75cde741e65",
+  "backbone_sha256": "c6fc025cae67cee295fa18eff0998f3ae5f0e7a7d662ca38ab7be77ad49665c9",
+  "train_indices_sha256": "0314a02c93f3a4c4050d93ea05c8a3cc505e05d077548b1cf868cca0b0531480",
+  "mean": [
+    0.44627469211154513,
+    0.4397101745605469,
+    0.40694697740342883
+  ],
+  "std": [
+    0.26019828854904303,
+    0.2567156276342492,
+    0.2713326448929238
+  ],
+  "device": "cuda"
+}

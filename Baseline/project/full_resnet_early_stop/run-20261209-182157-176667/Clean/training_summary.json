@@ -1,0 +1,10 @@
+{
+  "experiment": "Clean",
+  "best_epoch": 10,
+  "best_validation_loss": 0.4132306296825409,
+  "best_validation_accuracy": 0.877,
+  "epochs_completed": 20,
+  "stopped_early": true,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\full_resnet_early_stop\\run-20261209-182157-176667\\Clean\\best.pth",
+  "epoch_seconds_total": 153.1709093991667
+}

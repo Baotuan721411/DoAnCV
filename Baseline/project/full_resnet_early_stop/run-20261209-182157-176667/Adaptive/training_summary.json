@@ -1,0 +1,10 @@
+{
+  "experiment": "Adaptive",
+  "best_epoch": 22,
+  "best_validation_loss": 0.3425557827949524,
+  "best_validation_accuracy": 0.885,
+  "epochs_completed": 32,
+  "stopped_early": true,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\full_resnet_early_stop\\run-20261209-182157-176667\\Adaptive\\best.pth",
+  "epoch_seconds_total": 691.4257600000128
+}

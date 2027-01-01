@@ -1,0 +1,2 @@
+experiment,best_epoch,best_validation_accuracy,best_checkpoint,train_seconds,epoch_seconds_total,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+E4,26,0.861,E:\CV\project\Baseline\project\sample_adaptive_corruption\run-20261208-233527\E4\best.pth,332.5879281004891,369.38711159909144,0.858375,0.8581975710469146,0.53506,0.5244956395687171,0.323315,0.3337019314781975

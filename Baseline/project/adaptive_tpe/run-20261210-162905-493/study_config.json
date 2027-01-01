@@ -1,0 +1,87 @@
+{
+  "training": {
+    "seed": 42,
+    "max_epochs": 50,
+    "batch_size": 64,
+    "train_split_sha256": "0314a02c93f3a4c4050d93ea05c8a3cc505e05d077548b1cf868cca0b0531480",
+    "validation_split_sha256": "e6d016786df023045035265a8a27ac4e5e7c07dfd0e61b5d1132f3e30c532bb7",
+    "normalization_mean": [
+      0.44627469211154513,
+      0.4397101745605469,
+      0.40694697740342883
+    ],
+    "normalization_std": [
+      0.26019828854904303,
+      0.2567156276342492,
+      0.2713326448929238
+    ],
+    "horizontal_flip_probability": 0.5,
+    "batchnorm_running_stats": "frozen",
+    "trainable_parameters": 11181642,
+    "optimizer": "SGD",
+    "learning_rate": 0.001,
+    "momentum": 0.0,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "scheduler_t_max": 50,
+    "warmup_epochs": 5,
+    "adaptive_update_interval": 1,
+    "shared_warmup": [
+      "E1",
+      "Adaptive",
+      "E4"
+    ],
+    "early_stopping_monitor": "clean_validation_loss",
+    "early_stopping_patience": 10,
+    "min_delta": 0.0,
+    "device": "cuda"
+  },
+  "objective": "min_clean_validation_loss",
+  "startup_trials": 10,
+  "total_trials": 30,
+  "report_milestones": [
+    10,
+    20,
+    30
+  ],
+  "good_fraction": 0.1,
+  "sampler": "Optuna multivariate TPE",
+  "sampler_seed": 42,
+  "search_space": {
+    "adaptive_mix": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "ema_alpha": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.9
+    ],
+    "temperature": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "update_interval": [
+      1,
+      3,
+      5,
+      10
+    ]
+  },
+  "reference_run": "E:/CV/project/Baseline/project/full_resnet_early_stop/run-20261209-182157-176667",
+  "reference_parameters": {
+    "adaptive_mix": 0.5,
+    "ema_alpha": 0.5,
+    "temperature": 1.0,
+    "update_interval": 1
+  },
+  "warmup_sha256": {
+    "warmup_last.pth": "2927a2e7fe6a55ab4b228bd87e771f37afe7499319a4a61aac3c4df7e82fae8e",
+    "warmup_best.pth": "8ccc002b730df6dc611041bffc3c5b216b36387efc38653c5dd37cafef222966"
+  }
+}

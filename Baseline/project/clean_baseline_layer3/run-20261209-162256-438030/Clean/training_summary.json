@@ -1,0 +1,7 @@
+{
+  "experiment": "Clean",
+  "best_epoch": 27,
+  "best_validation_accuracy": 0.884,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\clean_baseline_layer3\\run-20261209-162256-438030\\Clean\\best.pth",
+  "epoch_seconds_total": 310.3360110986978
+}

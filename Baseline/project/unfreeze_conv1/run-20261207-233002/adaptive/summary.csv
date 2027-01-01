@@ -1,0 +1,2 @@
+method,best_epoch,best_validation_accuracy,best_checkpoint,train_seconds,routing_seconds,val_c_setup_seconds,loop_seconds,train_clean_accuracy,validation_clean_accuracy,test_clean_accuracy,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+adaptive,34,0.859,E:\CV\project\Baseline\project\unfreeze_conv1\run-20261207-233002\adaptive\best.pth,377.8871207991615,129.82052020030096,13.928808600176126,548.5175927001983,0.88175,0.859,0.857875,0.857875,0.8577300334907821,0.5463233333333334,0.5370994107810332,0.31155166666666667,0.32063062270974896

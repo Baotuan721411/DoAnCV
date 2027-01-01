@@ -1,0 +1,2 @@
+method,best_epoch,best_checkpoint,best_validation_accuracy,train_seconds,routing_seconds,loop_seconds,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+adaptive,37,E:\CV\project\Baseline\project\patch_corruption\run-20261207-211854\adaptive\best.pth,0.861,283.4292171988636,5.405163001269102,291.40459319995716,0.8585,0.858156361596356,0.54572,0.5363224986161416,0.31278000000000006,0.32183386298021444

@@ -1,0 +1,10 @@
+{
+  "experiment": "Adaptive",
+  "best_epoch": 21,
+  "best_validation_loss": 0.3392781233787537,
+  "best_validation_accuracy": 0.887,
+  "epochs_completed": 31,
+  "stopped_early": true,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\adaptive_tpe\\run-20261210-162905-493\\trial-003\\Adaptive\\best.pth",
+  "epoch_seconds_total": 397.9713068981655
+}

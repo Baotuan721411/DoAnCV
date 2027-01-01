@@ -1,0 +1,2 @@
+method,best_epoch,best_validation_accuracy,best_checkpoint,train_seconds,routing_seconds,val_c_setup_seconds,loop_seconds,train_clean_accuracy,validation_clean_accuracy,test_clean_accuracy,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+uniform,34,0.858,E:\CV\project\Baseline\project\unfreeze_conv1\run-20261207-233002\uniform\best.pth,304.48472890164703,0.0,0.0,335.6818958004005,0.885,0.858,0.859625,0.859625,0.8593901326174477,0.5446866666666667,0.5351346259325354,0.3149383333333333,0.3242555066849123

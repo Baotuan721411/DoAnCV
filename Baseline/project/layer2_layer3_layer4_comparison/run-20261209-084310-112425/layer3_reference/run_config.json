@@ -1,0 +1,25 @@
+{
+  "methods": {
+    "E1": "Uniform",
+    "Adaptive": "Whole-image Adaptive",
+    "E4": "Sample-Adaptive"
+  },
+  "trainable_layers": [
+    "layer3",
+    "layer4",
+    "fc"
+  ],
+  "trainable_parameters": 10498570,
+  "batchnorm_running_stats": "frozen",
+  "frozen_parameters_and_buffers_sha256": "ebc80b7672c7ffad2ea2da2e17628e26d5c74e60b5d30ac0cf5ac653e1891fba",
+  "seed": 42,
+  "epochs": 50,
+  "training_images": 4000,
+  "clean_validation_images": 1000,
+  "clean_test_images": 8000,
+  "train_split_sha256": "0314a02c93f3a4c4050d93ea05c8a3cc505e05d077548b1cf868cca0b0531480",
+  "validation_split_sha256": "e6d016786df023045035265a8a27ac4e5e7c07dfd0e61b5d1132f3e30c532bb7",
+  "stl10c_test": "E:\\CV\\project\\data\\stl10_c",
+  "stl10c_test_reference_groups": "E:\\CV\\project\\Baseline\\project\\sample_adaptive_layer4\\run-20261209-000420\\E1\\stl10c_groups.csv",
+  "routing_validation": "E:\\CV\\project\\data\\stl10_val_c"
+}

@@ -1,0 +1,28 @@
+{
+  "methods": {
+    "E1": "Uniform",
+    "Adaptive": "Whole-image Adaptive",
+    "E4": "Sample-Adaptive"
+  },
+  "trainable_layers": [
+    "layer2",
+    "layer3",
+    "layer4",
+    "fc"
+  ],
+  "trainable_parameters": 11024138,
+  "batchnorm_running_stats": "frozen",
+  "frozen_parameters_and_buffers_sha256": "4fcb3db9e69ee7c34ad35c2985df58c6049f0eeaa12519cbc80d4c6c8ecedc96",
+  "seed": 42,
+  "epochs": 50,
+  "training_images": 4000,
+  "clean_validation_images": 1000,
+  "clean_test_images": 8000,
+  "train_split_sha256": "0314a02c93f3a4c4050d93ea05c8a3cc505e05d077548b1cf868cca0b0531480",
+  "validation_split_sha256": "e6d016786df023045035265a8a27ac4e5e7c07dfd0e61b5d1132f3e30c532bb7",
+  "stl10c_test": "E:\\CV\\project\\data\\stl10_c",
+  "stl10c_test_reference_groups": "E:\\CV\\project\\Baseline\\project\\layer2_layer3_layer4_comparison\\run-20261209-084310-112425\\layer3_reference\\comparison_by_corruption_and_severity.csv",
+  "routing_validation": "E:\\CV\\project\\data\\stl10_val_c",
+  "layer3_source_run": "E:\\CV\\project\\Baseline\\project\\layer3_layer4_comparison\\run-20261209-080422-401242",
+  "layer3_results_snapshot": "E:\\CV\\project\\Baseline\\project\\layer2_layer3_layer4_comparison\\run-20261209-084310-112425\\layer3_reference"
+}

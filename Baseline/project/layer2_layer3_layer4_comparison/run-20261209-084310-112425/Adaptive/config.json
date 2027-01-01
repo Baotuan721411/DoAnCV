@@ -1,0 +1,43 @@
+{
+  "method": "Adaptive",
+  "policy_after_warmup": "val_c_routing_whole_image",
+  "train_layer4": true,
+  "seed": 42,
+  "epochs": 50,
+  "batch_size": 64,
+  "warmup_epochs": 10,
+  "routing_interval": 5,
+  "adaptive_mix": 0.5,
+  "ema_alpha": 0.5,
+  "routing_temperature": 1.0,
+  "routing_source": "E:\\CV\\project\\data\\stl10_val_c",
+  "corruption_probability": 0.5,
+  "train_split_sha256": "0314a02c93f3a4c4050d93ea05c8a3cc505e05d077548b1cf868cca0b0531480",
+  "validation_split_sha256": "e6d016786df023045035265a8a27ac4e5e7c07dfd0e61b5d1132f3e30c532bb7",
+  "normalization_mean": [
+    0.44627469211154513,
+    0.4397101745605469,
+    0.40694697740342883
+  ],
+  "normalization_std": [
+    0.26019828854904303,
+    0.2567156276342492,
+    0.2713326448929238
+  ],
+  "training_samples": 4000,
+  "optimizer_steps_per_epoch": 63,
+  "optimizer": "SGD",
+  "learning_rate": 0.001,
+  "momentum": 0,
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "scheduler_t_max": 50,
+  "trainable_parameters": 11024138,
+  "num_workers": 0,
+  "frozen_backbone_sha256": "4fcb3db9e69ee7c34ad35c2985df58c6049f0eeaa12519cbc80d4c6c8ecedc96",
+  "device": "cuda",
+  "batchnorm_running_stats": "frozen",
+  "horizontal_flip_probability": 0.5,
+  "train_layer2": true,
+  "train_layer3": true
+}

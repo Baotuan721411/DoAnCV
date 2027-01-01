@@ -1,0 +1,2 @@
+experiment,best_epoch,best_validation_loss,best_validation_accuracy,epochs_completed,stopped_early,best_checkpoint,epoch_seconds_total,adaptive_mix,ema_alpha,temperature,update_interval,completion_order,trial,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+Adaptive,29,0.3233671350479126,0.892,39,True,E:\CV\project\Baseline\project\adaptive_tpe\run-20261210-162905-493\trial-021\Adaptive\best.pth,562.8100064983591,1.0,0.2,0.5,3,19,21,0.89275,0.8928105725869668,0.7093400000000002,0.7045533581170611,0.18340999999999985,0.18825721446990573

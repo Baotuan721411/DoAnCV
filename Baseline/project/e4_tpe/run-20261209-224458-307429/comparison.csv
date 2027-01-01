@@ -1,0 +1,3 @@
+configuration,trial,composite_probability,beta,min_observations,secondary_area,update_interval,experiment,best_epoch,best_validation_loss,best_validation_accuracy,epochs_completed,stopped_early,best_checkpoint,epoch_seconds_total,validation_macro_f1_at_best,delta_validation_loss
+E4 original,0,1.0,0.8,1,0.5,1,E4,24,0.3353711109161377,0.891,34,True,E:\CV\project\Baseline\project\e4_tpe\run-20261209-224458-307429\trial-000\E4\best.pth,409.7257599988952,0.891028854818065,0.0
+Best found,31,0.75,0.2,2,0.25,5,E4,31,0.3250330762863159,0.894,41,True,E:\CV\project\Baseline\project\e4_tpe\run-20261209-224458-307429\trial-031\E4\best.pth,476.52235159883276,0.8938939257402045,-0.010338034629821802

@@ -1,0 +1,2 @@
+experiment,best_epoch,best_validation_loss,best_validation_accuracy,epochs_completed,stopped_early,best_checkpoint,epoch_seconds_total,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+E4,38,0.3337887141704559,0.89,48,True,E:\CV\project\Baseline\project\full_resnet_early_stop\run-20261209-182157-176667\E4\best.pth,585.5028737015091,0.902625,0.9025246551924049,0.6974999999999999,0.6925254067952253,0.2051250000000001,0.20999924839717954

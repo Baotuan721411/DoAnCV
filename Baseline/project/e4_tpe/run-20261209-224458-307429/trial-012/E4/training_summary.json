@@ -1,0 +1,10 @@
+{
+  "experiment": "E4",
+  "best_epoch": 38,
+  "best_validation_loss": 0.3379965395927429,
+  "best_validation_accuracy": 0.894,
+  "epochs_completed": 48,
+  "stopped_early": true,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\e4_tpe\\run-20261209-224458-307429\\trial-012\\E4\\best.pth",
+  "epoch_seconds_total": 567.4285334986635
+}

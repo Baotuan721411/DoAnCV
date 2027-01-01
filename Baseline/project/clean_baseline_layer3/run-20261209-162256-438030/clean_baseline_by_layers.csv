@@ -1,0 +1,3 @@
+trainable_layers,best_epoch,best_validation_accuracy,clean_accuracy,clean_macro_f1,mCA,mCF1,best_checkpoint
+FC,35,0.872,0.86475,0.8648179979297648,0.500045,0.4836708447681354,E:\CV\project\Baseline\project\checkpoints\resnet18_stl10_best_SGD_seed42.pth
+"layer3, layer4, FC",27,0.884,0.886375,0.8864299906921534,0.549065,0.53612994139568,E:\CV\project\Baseline\project\clean_baseline_layer3\run-20261209-162256-438030\Clean\best.pth

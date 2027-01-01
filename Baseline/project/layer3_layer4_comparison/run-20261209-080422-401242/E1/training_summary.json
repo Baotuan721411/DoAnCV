@@ -1,0 +1,8 @@
+{
+  "experiment": "E1",
+  "best_epoch": 29,
+  "best_validation_accuracy": 0.89,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\layer3_layer4_comparison\\run-20261209-080422-401242\\E1\\best.pth",
+  "train_seconds": 287.77237969683483,
+  "epoch_seconds_total": 318.5501087992452
+}

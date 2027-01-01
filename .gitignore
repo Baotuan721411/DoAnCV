@@ -1,0 +1,13 @@
+# Local datasets and downloaded caches
+/data/stl10_binary/
+/data/stl10_binary.tar.gz
+/data/stl10_binary.zip
+/data/stl10_c/
+/data/stl10_val_c/
+/data/stl10_val_c_preview.png
+/hf_cache/
+
+# Generated model checkpoints
+*.pth
+*.pt
+*.ckpt

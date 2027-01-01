@@ -1,0 +1,2 @@
+experiment,best_epoch,best_validation_loss,best_validation_accuracy,epochs_completed,stopped_early,best_checkpoint,epoch_seconds_total,composite_probability,beta,min_observations,secondary_area,update_interval,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+E4,24,0.33105499887466433,0.891,34,True,E:\CV\project\Baseline\project\e4_ema_05\E4\best.pth,333.57071750052273,1.0,0.5,1,0.5,1,0.897375,0.8972259197731874,0.6778633333333333,0.6711133293773686,0.21951166666666677,0.22611259039581888

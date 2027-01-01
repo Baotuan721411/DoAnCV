@@ -1,0 +1,2 @@
+experiment,best_epoch,best_validation_accuracy,best_checkpoint,train_seconds,epoch_seconds_total,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+E1,22,0.887,E:\CV\project\Baseline\project\layer2_layer3_layer4_comparison\run-20261209-084310-112425\E1\best.pth,286.0947952987626,314.4269964005798,0.88925,0.8894988324719699,0.6830416666666665,0.6781219092052299,0.20620833333333344,0.21137692326674007

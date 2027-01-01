@@ -1,0 +1,5 @@
+stage,completion_order,trial,adaptive_mix,ema_alpha,temperature,update_interval,best_epoch,epochs_completed,best_validation_loss,best_validation_accuracy,validation_macro_f1_at_best,delta_loss_vs_original,delta_loss_vs_best_first_10,best_checkpoint
+Adaptive_original,,,0.5,0.5,1.0,1,22,32,0.3425557827949524,0.885,0.8848253954338127,0E-16,0.01709960651397706,E:\CV\project\Baseline\project\full_resnet_early_stop\run-20261209-182157-176667\Adaptive\best.pth
+Best_first_10,2,1,0.5,0.2,0.5,5,34,44,0.32545617628097534,0.894,0.8938210646039012,-0.01709960651397706,0E-17,E:\CV\project\Baseline\project\adaptive_tpe\run-20261210-162905-493\trial-001\Adaptive\best.pth
+Best_trials_11_to_20,19,21,1.0,0.2,0.5,3,29,39,0.3233671350479126,0.892,0.8920567846065799,-0.0191886477470398,-0.00208904123306274,E:\CV\project\Baseline\project\adaptive_tpe\run-20261210-162905-493\trial-021\Adaptive\best.pth
+Best_all_20,19,21,1.0,0.2,0.5,3,29,39,0.3233671350479126,0.892,0.8920567846065799,-0.0191886477470398,-0.00208904123306274,E:\CV\project\Baseline\project\adaptive_tpe\run-20261210-162905-493\trial-021\Adaptive\best.pth

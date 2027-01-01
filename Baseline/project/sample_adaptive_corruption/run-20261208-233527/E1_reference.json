@@ -1,0 +1,8 @@
+{
+  "experiment": "E1",
+  "source_summary": "E:\\CV\\project\\Baseline\\project\\patch_corruption\\run-20261207-211854\\uniform\\summary.csv",
+  "source_groups": "E:\\CV\\project\\Baseline\\project\\patch_corruption\\run-20261207-211854\\uniform\\stl10c_groups.csv",
+  "epoch_seconds_total": 427.9999999999999,
+  "seed": 42,
+  "trainable_parameters": 5130
+}

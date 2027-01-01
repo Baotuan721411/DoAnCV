@@ -1,0 +1,9 @@
+{
+  "best_epoch": 34,
+  "best_validation_accuracy": 0.859,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\unfreeze_conv1\\run-20261207-233002\\adaptive\\best.pth",
+  "train_seconds": 377.8871207991615,
+  "routing_seconds": 129.82052020030096,
+  "val_c_setup_seconds": 13.928808600176126,
+  "loop_seconds": 548.5175927001983
+}

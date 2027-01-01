@@ -1,0 +1,36 @@
+{
+  "method": "clean_baseline",
+  "training_seed": 42,
+  "epochs": 50,
+  "batch_size": 64,
+  "conv1_learning_rate": 0.0001,
+  "fc_learning_rate": 0.001,
+  "momentum": 0.0,
+  "weight_decay": 0.0001,
+  "scheduler_t_max": 50,
+  "eta_min": 0.0,
+  "num_workers": 0,
+  "flip_probability": 0.5,
+  "corruption_probability": 0,
+  "routing_warmup": null,
+  "routing_interval": null,
+  "adaptive_mix": null,
+  "ema_alpha": null,
+  "routing_temperature": null,
+  "initial_trainable_sha256": "cf6c6195a00b54d2d62f1611c7c6171dbdce555eddee65b0190af72f0a3a11bc",
+  "frozen_sha256": "43c3ad54d72d14e8fa87a2bdb4ba4da7c09ac80a20bf5e29146df17be897fbc9",
+  "train_indices_sha256": "0314a02c93f3a4c4050d93ea05c8a3cc505e05d077548b1cf868cca0b0531480",
+  "mean": [
+    0.44627469211154513,
+    0.4397101745605469,
+    0.40694697740342883
+  ],
+  "std": [
+    0.26019828854904303,
+    0.2567156276342492,
+    0.2713326448929238
+  ],
+  "device": "cuda",
+  "torch_version": "2.7.1+cu118",
+  "trainable_parameters": 14538
+}

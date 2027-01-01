@@ -1,0 +1,8 @@
+{
+  "experiment": "E4",
+  "best_epoch": 26,
+  "best_validation_accuracy": 0.861,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\sample_adaptive_corruption\\run-20261208-233527\\E4\\best.pth",
+  "train_seconds": 332.5879281004891,
+  "epoch_seconds_total": 369.38711159909144
+}

@@ -1,0 +1,2 @@
+method,best_epoch,best_checkpoint,clean_accuracy,clean_macro_f1,mCA,mCF1,accuracy_gap,f1_gap
+clean_baseline,35,E:\CV\project\Baseline\project\checkpoints\resnet18_stl10_best_SGD_seed42.pth,0.86475,0.8648179979297648,0.500045,0.48367084476813543,0.36470500000000006,0.38114715316162934

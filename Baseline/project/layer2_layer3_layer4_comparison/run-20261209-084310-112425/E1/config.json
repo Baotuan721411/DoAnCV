@@ -1,0 +1,52 @@
+{
+  "method": "E1",
+  "policy_after_warmup": "single",
+  "seed": 42,
+  "epochs": 50,
+  "warmup_epochs": 5,
+  "batch_size": 64,
+  "training_samples": 4000,
+  "optimizer_steps_per_epoch": 63,
+  "corruption_probability": 0.5,
+  "corruption_gate": "baseline_sample_bernoulli",
+  "augmentation_probability": [
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666
+  ],
+  "severity": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "historical_beta": 0.8,
+  "optimizer": "SGD",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "momentum": 0,
+  "scheduler": "CosineAnnealingLR",
+  "scheduler_t_max": 50,
+  "trainable_parameters": 11024138,
+  "num_workers": 0,
+  "frozen_backbone_sha256": "4fcb3db9e69ee7c34ad35c2985df58c6049f0eeaa12519cbc80d4c6c8ecedc96",
+  "device": "cuda",
+  "train_split_sha256": "0314a02c93f3a4c4050d93ea05c8a3cc505e05d077548b1cf868cca0b0531480",
+  "normalization_mean": [
+    0.44627469211154513,
+    0.4397101745605469,
+    0.40694697740342883
+  ],
+  "normalization_std": [
+    0.26019828854904303,
+    0.2567156276342492,
+    0.2713326448929238
+  ],
+  "train_layer2": true,
+  "train_layer3": true,
+  "train_layer4": true
+}

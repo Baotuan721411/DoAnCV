@@ -1,0 +1,8 @@
+{
+  "best_epoch": 37,
+  "best_validation_accuracy": 0.861,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\patch_corruption\\run-20261207-211854\\adaptive\\best.pth",
+  "train_seconds": 283.4292171988636,
+  "routing_seconds": 5.405163001269102,
+  "loop_seconds": 291.40459319995716
+}

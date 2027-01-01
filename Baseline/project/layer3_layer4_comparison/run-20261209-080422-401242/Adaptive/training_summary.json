@@ -1,0 +1,8 @@
+{
+  "experiment": "Adaptive",
+  "best_epoch": 37,
+  "best_validation_accuracy": 0.891,
+  "best_checkpoint": "E:\\CV\\project\\Baseline\\project\\layer3_layer4_comparison\\run-20261209-080422-401242\\Adaptive\\best.pth",
+  "train_seconds": 273.91812570020556,
+  "epoch_seconds_total": 337.1786945005879
+}
